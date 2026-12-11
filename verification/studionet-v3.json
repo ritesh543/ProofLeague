@@ -1,0 +1,360 @@
+{
+  "project": "ProofLeague V3",
+  "network": "Studionet",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "deployment_method": "GenLayer Studio hosted RPC (GenLayerJS)",
+  "author": "0x5546b6af73fa769bac4cbd230fa6fef9602ba0bd",
+  "source_sha256": "2dec6336e03948a3d2cf690602e8319cf78d15a6b8d13a5d343af6376d7a6170",
+  "transactions": {
+    "deployment": {
+      "hash": "0xf795f564ca3bae4c1323231fecde3790eae4986fd08cd6b19d50c7a4878f8e4a",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xf795f564ca3bae4c1323231fecde3790eae4986fd08cd6b19d50c7a4878f8e4a",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "create": {
+      "hash": "0x9c628dfa1e97a6b2e79571a512464a20ec10475f2520e4bfea580650f314a8cb",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x9c628dfa1e97a6b2e79571a512464a20ec10475f2520e4bfea580650f314a8cb",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "submit/ClearVisit": {
+      "hash": "0xc2932e5552b1fbd870a3d8d9b4289e49547ea909e37125c84dfac5db593fb7ed",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xc2932e5552b1fbd870a3d8d9b4289e49547ea909e37125c84dfac5db593fb7ed",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "submit/CardRoute": {
+      "hash": "0xda5ae7754048334b0cd33f54436a10b5208d6ce427e8ebe10a4d768af6f4f662",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xda5ae7754048334b0cd33f54436a10b5208d6ce427e8ebe10a4d768af6f4f662",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "lock": {
+      "hash": "0xb1b93775929cd4ed97f4e9c22f35c000efa60c11a7d002481fba35f517307dce",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xb1b93775929cd4ed97f4e9c22f35c000efa60c11a7d002481fba35f517307dce",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "verify/1": {
+      "hash": "0xb7a3280fee7e3e293e622fd81075c383ab7c63c7787d1f2341a379623fb67a52",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xb7a3280fee7e3e293e622fd81075c383ab7c63c7787d1f2341a379623fb67a52",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "verify/2": {
+      "hash": "0x708cf655623ac96b45ea26da047d43a2c718e6fdfa34d8625b6132aa9140dcfc",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x708cf655623ac96b45ea26da047d43a2c718e6fdfa34d8625b6132aa9140dcfc",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "review/1/1": {
+      "hash": "0xacae56db92ee6e22741c476ecb21bfa44e361c4b83dbda6ef2c4475141b6b01b",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xacae56db92ee6e22741c476ecb21bfa44e361c4b83dbda6ef2c4475141b6b01b",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "review/1/2": {
+      "hash": "0x2deda3728e221003e00dac2e58c7c510b0668f60d5c50f78297dcbdd7d945d6a",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x2deda3728e221003e00dac2e58c7c510b0668f60d5c50f78297dcbdd7d945d6a",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "review/2/1": {
+      "hash": "0xff47d442ba008161930db0e643536e60b81dcc24e997368a5b495bf049db3de2",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xff47d442ba008161930db0e643536e60b81dcc24e997368a5b495bf049db3de2",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "review/2/2": {
+      "hash": "0x0a9ffbd1109b9a36e0a954ea5c10964bf279d5bbe6ec4bb82e0f26490c67e20c",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x0a9ffbd1109b9a36e0a954ea5c10964bf279d5bbe6ec4bb82e0f26490c67e20c",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    },
+    "rank": {
+      "hash": "0xb857976c3fb29382a6739fa9e27b93aad7e2999bf921bd770cd342993b582dae",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xb857976c3fb29382a6739fa9e27b93aad7e2999bf921bd770cd342993b582dae",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF"
+    }
+  },
+  "receipts": [],
+  "contract_address": "0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF",
+  "onchain_source_sha256": "2dec6336e03948a3d2cf690602e8319cf78d15a6b8d13a5d343af6376d7a6170",
+  "studio_url": "https://studio.genlayer.com/contracts?import-contract=0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF",
+  "explorer_url": "https://explorer-studio.genlayer.com/address/0x7dd00e1E325d63a34f0f9b9636bE77b547268DfF",
+  "board": {
+    "brief": "Build a tool that makes public information easier to act on. Show a real user decision, official sources, and a working next step. This seeded example uses QA wallets, not outside entrants.",
+    "entries": [
+      {
+        "commit": "ffe2481e5a6575805d957da650788e391c1dce5c",
+        "demo": "https://thefarlax.github.io/ClearVisit/?verify=ffe2481",
+        "evidence": {
+          "bytes": 8622,
+          "lines": 127,
+          "sha256": "0247e755fe577149ad4fadbcc6a7fe8c60a9a591594fe4acb7da039d243694e3",
+          "status": "verified"
+        },
+        "id": 1,
+        "path": "src/app.js",
+        "repository": "TheFarLax/ClearVisit",
+        "reviews": [
+          {
+            "criteria": [
+              {
+                "id": "usefulness",
+                "max": 30,
+                "points": 28,
+                "reason": "The National Gallery brief answers a concrete question before a wheelchair user travels: which public entrance has step-free access."
+              },
+              {
+                "id": "working",
+                "max": 30,
+                "points": 27,
+                "reason": "The National Gallery showed the Sainsbury Wing statement and an official link; using Earlier brief changed the navigation to Latest brief."
+              },
+              {
+                "id": "code",
+                "max": 25,
+                "points": 22,
+                "reason": "The renderer rejects a receipt for the wrong venue, checks its source URL, and shows an error before treating it as valid evidence."
+              },
+              {
+                "id": "usability",
+                "max": 15,
+                "points": 14,
+                "reason": "One venue selector opens a useful result without wallet setup. Advice to confirm access in person is visible in the page."
+              }
+            ],
+            "demo_status": "checked",
+            "line": 39,
+            "reviewer": "0xf1fe27ea69646e95cc58688fbbacf2b63371ce9f",
+            "submitted_at": 1796966726,
+            "total": 91
+          },
+          {
+            "criteria": [
+              {
+                "id": "usefulness",
+                "max": 30,
+                "points": 28,
+                "reason": "The brief combines entrance and facilities information in one place, but the pilot is limited to three London venues."
+              },
+              {
+                "id": "working",
+                "max": 30,
+                "points": 26,
+                "reason": "The read-only brief and revision navigation worked. The demo did not establish live lift status or test a wallet refresh."
+              },
+              {
+                "id": "code",
+                "max": 25,
+                "points": 21,
+                "reason": "The code rejects quote fragments that look like headings, but its verb and word-count heuristic is not a semantic accessibility check."
+              },
+              {
+                "id": "usability",
+                "max": 15,
+                "points": 12,
+                "reason": "The three facility cards and venue link are clear; a new visitor still has to understand that the tool reflects published guidance, not live conditions."
+              }
+            ],
+            "demo_status": "checked",
+            "line": 51,
+            "reviewer": "0x3b4b28fb96b9afeb366a837bf5f3b1e9e2b5ea26",
+            "submitted_at": 1796966746,
+            "total": 87
+          }
+        ],
+        "source": "https://raw.githubusercontent.com/thefarlax/clearvisit/ffe2481e5a6575805d957da650788e391c1dce5c/src/app.js",
+        "verdict": {
+          "checks": [
+            {
+              "id": "usefulness",
+              "max": 30,
+              "points": 28
+            },
+            {
+              "id": "working",
+              "max": 30,
+              "points": 26.5
+            },
+            {
+              "id": "code",
+              "max": 25,
+              "points": 21.5
+            },
+            {
+              "id": "usability",
+              "max": 15,
+              "points": 13
+            }
+          ],
+          "score": 89,
+          "score_twice": 178,
+          "sha256": "0247e755fe577149ad4fadbcc6a7fe8c60a9a591594fe4acb7da039d243694e3",
+          "spread": 4,
+          "status": "scored"
+        },
+        "wallet": "0x6b20950bd02d594460486c34c897541051534c02"
+      },
+      {
+        "commit": "95cd5d901987363c85b28126f24972fbff5412fa",
+        "demo": "https://ritesh543.github.io/CardRoute/?verify=95cd5d9",
+        "evidence": {
+          "bytes": 10189,
+          "lines": 153,
+          "sha256": "d648494756e7a6fbd9c3d121c93d922e22de714d06550294aefd082abf7f2f94",
+          "status": "verified"
+        },
+        "id": 2,
+        "path": "src/app.js",
+        "repository": "ritesh543/CardRoute",
+        "reviews": [
+          {
+            "criteria": [
+              {
+                "id": "usefulness",
+                "max": 30,
+                "points": 28,
+                "reason": "The U.S. reader outside New York can distinguish the Brooklyn digital option from a physical card before starting an application."
+              },
+              {
+                "id": "working",
+                "max": 30,
+                "points": 26,
+                "reason": "Selecting the U.S. age route showed Books Unbanned and a checklist. The app correctly warned that the GenLayer record did not cover the U.S. condition."
+              },
+              {
+                "id": "code",
+                "max": 25,
+                "points": 21,
+                "reason": "The UI delegates matching to getPath and has separate handling for an unsupported choice, unavailable evidence, and a confirmed route."
+              },
+              {
+                "id": "usability",
+                "max": 15,
+                "points": 14,
+                "reason": "The “Which sounds like you?” choices and next-step checklist let someone navigate the core path without connecting a wallet."
+              }
+            ],
+            "demo_status": "checked",
+            "line": 29,
+            "reviewer": "0xf1fe27ea69646e95cc58688fbbacf2b63371ce9f",
+            "submitted_at": 1796966769,
+            "total": 89
+          },
+          {
+            "criteria": [
+              {
+                "id": "usefulness",
+                "max": 30,
+                "points": 27,
+                "reason": "The route answers a practical eligibility question and links onward rather than collecting an address or applying on the person’s behalf."
+              },
+              {
+                "id": "working",
+                "max": 30,
+                "points": 25,
+                "reason": "The Books Unbanned path worked with saved records, not a fresh verification. It deliberately sends the user to the official library application."
+              },
+              {
+                "id": "code",
+                "max": 25,
+                "points": 21,
+                "reason": "The selected route can display an explicit evidence note next to the receipt so that unchecked conditions are not presented as verified."
+              },
+              {
+                "id": "usability",
+                "max": 15,
+                "points": 12,
+                "reason": "The answer gives a direct action and an official policy link, though wallet and source-ledger controls can add complexity outside the main flow."
+              }
+            ],
+            "demo_status": "checked",
+            "line": 54,
+            "reviewer": "0x3b4b28fb96b9afeb366a837bf5f3b1e9e2b5ea26",
+            "submitted_at": 1796966798,
+            "total": 85
+          }
+        ],
+        "source": "https://raw.githubusercontent.com/ritesh543/cardroute/95cd5d901987363c85b28126f24972fbff5412fa/src/app.js",
+        "verdict": {
+          "checks": [
+            {
+              "id": "usefulness",
+              "max": 30,
+              "points": 27.5
+            },
+            {
+              "id": "working",
+              "max": 30,
+              "points": 25.5
+            },
+            {
+              "id": "code",
+              "max": 25,
+              "points": 21
+            },
+            {
+              "id": "usability",
+              "max": 15,
+              "points": 13
+            }
+          ],
+          "score": 87,
+          "score_twice": 174,
+          "sha256": "d648494756e7a6fbd9c3d121c93d922e22de714d06550294aefd082abf7f2f94",
+          "spread": 4,
+          "status": "scored"
+        },
+        "wallet": "0x011585f134ef1976c29b89201d7c7e01f87ed956"
+      }
+    ],
+    "entries_count": 2,
+    "finalized_at": 1796966818,
+    "host": "0x5546b6af73fa769bac4cbd230fa6fef9602ba0bd",
+    "id": 1,
+    "judged_count": 2,
+    "partial_review": false,
+    "phase": "finalized",
+    "ranking": [
+      {
+        "entry": 1,
+        "rank": 1,
+        "score": 89,
+        "score_twice": 178
+      },
+      {
+        "entry": 2,
+        "rank": 2,
+        "score": 87,
+        "score_twice": 174
+      }
+    ],
+    "review_deadline": 1797139390,
+    "reviewers": [
+      "0xf1fe27ea69646e95cc58688fbbacf2b63371ce9f",
+      "0x3b4b28fb96b9afeb366a837bf5f3b1e9e2b5ea26"
+    ],
+    "rubric": "project-review-v3",
+    "submission_deadline": 1797052990,
+    "timed_out_count": 0,
+    "title": "Public Info Build Sprint",
+    "verified_count": 2
+  }
+}

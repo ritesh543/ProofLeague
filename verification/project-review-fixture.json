@@ -1,0 +1,94 @@
+{
+  "ClearVisit": [
+    {
+      "demo_status": "checked",
+      "line": 39,
+      "criteria": {
+        "usefulness": {
+          "points": 28,
+          "reason": "The National Gallery brief answers a concrete question before a wheelchair user travels: which public entrance has step-free access."
+        },
+        "working": {
+          "points": 27,
+          "reason": "The National Gallery showed the Sainsbury Wing statement and an official link; using Earlier brief changed the navigation to Latest brief."
+        },
+        "code": {
+          "points": 22,
+          "reason": "The renderer rejects a receipt for the wrong venue, checks its source URL, and shows an error before treating it as valid evidence."
+        },
+        "usability": {
+          "points": 14,
+          "reason": "One venue selector opens a useful result without wallet setup. Advice to confirm access in person is visible in the page."
+        }
+      }
+    },
+    {
+      "demo_status": "checked",
+      "line": 51,
+      "criteria": {
+        "usefulness": {
+          "points": 28,
+          "reason": "The brief combines entrance and facilities information in one place, but the pilot is limited to three London venues."
+        },
+        "working": {
+          "points": 26,
+          "reason": "The read-only brief and revision navigation worked. The demo did not establish live lift status or test a wallet refresh."
+        },
+        "code": {
+          "points": 21,
+          "reason": "The code rejects quote fragments that look like headings, but its verb and word-count heuristic is not a semantic accessibility check."
+        },
+        "usability": {
+          "points": 12,
+          "reason": "The three facility cards and venue link are clear; a new visitor still has to understand that the tool reflects published guidance, not live conditions."
+        }
+      }
+    }
+  ],
+  "CardRoute": [
+    {
+      "demo_status": "checked",
+      "line": 29,
+      "criteria": {
+        "usefulness": {
+          "points": 28,
+          "reason": "The U.S. reader outside New York can distinguish the Brooklyn digital option from a physical card before starting an application."
+        },
+        "working": {
+          "points": 26,
+          "reason": "Selecting the U.S. age route showed Books Unbanned and a checklist. The app correctly warned that the GenLayer record did not cover the U.S. condition."
+        },
+        "code": {
+          "points": 21,
+          "reason": "The UI delegates matching to getPath and has separate handling for an unsupported choice, unavailable evidence, and a confirmed route."
+        },
+        "usability": {
+          "points": 14,
+          "reason": "The “Which sounds like you?” choices and next-step checklist let someone navigate the core path without connecting a wallet."
+        }
+      }
+    },
+    {
+      "demo_status": "checked",
+      "line": 54,
+      "criteria": {
+        "usefulness": {
+          "points": 27,
+          "reason": "The route answers a practical eligibility question and links onward rather than collecting an address or applying on the person’s behalf."
+        },
+        "working": {
+          "points": 25,
+          "reason": "The Books Unbanned path worked with saved records, not a fresh verification. It deliberately sends the user to the official library application."
+        },
+        "code": {
+          "points": 21,
+          "reason": "The selected route can display an explicit evidence note next to the receipt so that unchecked conditions are not presented as verified."
+        },
+        "usability": {
+          "points": 12,
+          "reason": "The answer gives a direct action and an official policy link, though wallet and source-ledger controls can add complexity outside the main flow."
+        }
+      }
+    }
+  ]
+}
